@@ -1,0 +1,14 @@
+/out/
+__pycache__/
+*.pyc
+*.dll
+*.pdb
+*.zip
+*.log
+*.cfg
+*.assets
+*.resS
+*.png
+.vs/
+.idea/
+.vscode/

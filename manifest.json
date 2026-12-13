@@ -1,0 +1,7 @@
+{
+  "name": "SailwindRussian",
+  "version_number": "1.0.2",
+  "website_url": "https://github.com/II-VAILE-II/Sailwind-Russian",
+  "description": "Russian localization for Sailwind 1.0.2. Switch between Russian and English with F2. Includes metric distance labels.",
+  "dependencies": ["BepInEx-BepInExPack-5.4.2305"]
+}
